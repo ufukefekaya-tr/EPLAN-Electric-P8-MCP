@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "eplan-p8": {
+      "command": "C:\\MCP\\EPLAN-Electric-P8-MCP\\python\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\MCP\\EPLAN-Electric-P8-MCP\\python\\mcp_server\\server.py"
+      ]
+    }
+  }
+}

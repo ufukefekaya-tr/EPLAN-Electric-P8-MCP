@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="202" viewBox="0 0 1040 202" role="img">
+<title>Örnek şema sayfasında iki cihaz konumu</title>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#324457"/></pattern></defs>
+<rect width="1040" height="202" rx="14" fill="#0c1826"/>
+<rect x="504" y="12" width="520" height="178" fill="url(#grid)"/>
+<rect x="33" y="39" width="7" height="17" rx="2" fill="#ffb870"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="53" y="54" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#ffb870" font-weight="700">EPLAN ELECTRIC P8</text>
+<text x="32" y="109" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" fill="#f8fbff" font-weight="700">Sayfa ve cihazlar</text>
+<text x="34" y="156" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#a8bbce" font-weight="500">Remote Client   /   P8</text>
+<rect x="592" y="28" width="345" height="145" rx="2" fill="#102234" stroke="#67849b" stroke-width="2"/>
+<path d="M592 69H937 M592 142H937 M817 142V173 M877 142V173" fill="none" stroke="#67849b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="611" y="57" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="19" fill="#ffb870" font-weight="600">+MCPTEST / 777</text>
+<rect x="635" y="89" width="28" height="31" rx="2" fill="#192e40" stroke="#ffb870" stroke-width="2"/>
+<path d="M649 79v10 M649 120v11" fill="none" stroke="#ffb870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="674" y="112" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#dee9f4" font-weight="500">-K1</text>
+<rect x="803" y="89" width="28" height="31" rx="2" fill="#192e40" stroke="#ffb870" stroke-width="2"/>
+<path d="M817 79v10 M817 120v11" fill="none" stroke="#ffb870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="842" y="112" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#dee9f4" font-weight="500">-K2</text>
+</g>
+</svg>
